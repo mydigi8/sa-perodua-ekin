@@ -1,0 +1,1309 @@
+<!doctype html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="metaTitle">SA Perodua Melaka Ekin | Trusted Sales Consultant</title>
+    <meta name="description" content="Dapatkan kereta Perodua idaman anda di Melaka dengan proses mudah, telus dan kelulusan pantas bersama SA Ekin.">
+
+    <!-- Resource Hints untuk Sambungan Pantas ke Server Imej & Font -->
+    <link rel="preconnect" href="https://i.ibb.co">
+    <link rel="dns-prefetch" href="https://i.ibb.co">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <!-- Memaksa Pelayar Memuatkan Imej Kritikal Dahulu (LCP Speedup) -->
+    <link rel="preload" fetchpriority="high" as="image" href="https://i.ibb.co/WW2dDSgx/perodua-melaka-ekin-sa.webp" type="image/webp">
+    <link rel="preload" fetchpriority="high" as="image" href="https://i.ibb.co/MxnJppWq/perodua-logo2.webp" type="image/webp">
+
+    <!-- Favicon & Mobile App Icons -->
+    <link rel="icon" type="image/png" href="https://i.ibb.co/MxnJppWq/perodua-logo2.webp">
+    <link rel="apple-touch-icon" href="https://i.ibb.co/MxnJppWq/perodua-logo2.webp">
+    <meta name="theme-color" content="#1a6b3a">
+
+    <!-- Meta Tags untuk Perkongsian Media Sosial (Thumbnail) -->
+    <meta property="og:title" id="metaOgTitle" content="SA Perodua Melaka Ekin | Trusted Sales Consultant">
+    <meta property="og:description" content="Drive Kereta Baru, Tanpa Stress & Tunggu Lama. Urusan mudah secara online atau kunjungi bilik pameran di Masjid Tanah.">
+    <meta property="og:image" content="https://i.ibb.co/WW2dDSgx/perodua-melaka-ekin-sa.webp">
+    <meta property="og:image:secure_url" content="https://i.ibb.co/WW2dDSgx/perodua-melaka-ekin-sa.webp">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" id="metaTwitterTitle" content="SA Perodua Melaka Ekin">
+    <meta name="twitter:description" content="Trusted Perodua Sales Consultant Melaka. Hubungi SA Ekin sekarang.">
+    <meta name="twitter:image" content="https://i.ibb.co/WW2dDSgx/perodua-melaka-ekin-sa.webp">
+
+    <!-- Fonts - Menggunakan Plus Jakarta Sans (Ditambah &display=swap untuk mempercepatkan renders) -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+    <!-- Libraries for PDF and Image export -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <style>
+        :root {
+            --green: #1a6b3a;
+            --green-lt: #2d8a50;
+            --green-xlt: #e8f4ec;
+            --green-dim: #f0f8f3;
+            --ink: #111212;
+            --muted: #6b7280;
+            --border: #e5e7eb;
+            --bg: #ffffff;
+            --bg2: #f9fafb;
+            --sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+            --shadow-md: 0 12px 30px -10px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 20px 50px -12px rgb(0 0 0 / 0.15);
+        }
+
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        html { scroll-padding-top: 130px; }
+        body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+        /* --- PROMO BANNER --- */
+        .promo-banner { background: linear-gradient(90deg, #1a6b3a, #2d8a50); color: white; padding: 12px 0; font-size: 13px; font-weight: 700; z-index: 1001; position: relative; overflow: hidden; white-space: nowrap; display: block; }
+        .promo-scroll-content { display: inline-block; padding-left: 100%; animation: promo-scroll 25s linear infinite; }
+        .promo-scroll-content:hover { animation-play-state: paused; }
+        .promo-btn { background: #ffcc00; color: #111; padding: 4px 12px; border-radius: 100px; text-decoration: none; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; transition: 0.3s; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-left: 15px; }
+        .promo-btn:hover { background: #fff; transform: translateY(-2px); }
+
+        /* --- HEADER --- */
+        header { position: fixed; top: 0; left: 0; right: 0; background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid transparent; z-index: 1000; transition: all 0.3s ease; }
+        header.scrolled { border-bottom: 1px solid var(--border); box-shadow: 0 4px 20px rgba(0,0,0,0.05); background: rgba(255, 255, 255, 0.95); }
+        .nav { height: 65px; display: flex; align-items: center; justify-content: space-between; }
+        .logo img { height: 35px; width: auto; }
+        .nav-links { display: flex; gap: 8px; }
+        .nav-links a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 600; padding: 10px 14px; border-radius: 8px; transition: 0.3s; }
+        .nav-links a:hover { color: var(--green); background: var(--green-xlt); }
+
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 14px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; transition: 0.3s; cursor: pointer; border: none; font-size: 14px; }
+        .btn-green { background: var(--green); color: white; box-shadow: 0 8px 20px -6px rgba(26, 107, 58, 0.3); }
+        .btn-green:hover { background: var(--green-lt); transform: translateY(-2px); }
+        .btn-outline { background: transparent; border: 2px solid var(--border); color: var(--ink); }
+        .btn-outline:hover { border-color: var(--green); color: var(--green); }
+
+        .menu-toggle { display: none; background: var(--green-xlt); border: none; font-size: 24px; cursor: pointer; padding: 8px 12px; border-radius: 8px; color: var(--green); z-index: 1100; }
+
+        /* Modern CSS containment to speed up rendering of offscreen sections */
+        .section { content-visibility: auto; contain-intrinsic-size: 500px; }
+
+        /* --- HERO --- */
+        .hero { padding: 180px 0 80px; background: radial-gradient(circle at 80% 20%, var(--green-xlt) 0%, transparent 50%); }
+        .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center; }
+        .hero-content h1 { font-size: clamp(36px, 4.2vw, 60px); line-height: 1.15; margin-bottom: 24px; font-weight: 800; letter-spacing: -0.03em; }
+        .hero-content h1 em { color: var(--green); font-style: italic; font-weight: 700; }
+        .hero-content p { font-size: 18px; color: var(--muted); margin-bottom: 40px; max-width: 500px; }
+        .hero-btns { display: flex; gap: 16px; margin-bottom: 48px; }
+        .hero-stats { display: inline-flex; gap: 40px; background: rgba(255,255,255,0.6); padding: 20px 32px; border-radius: 20px; border: 1px solid rgba(0,0,0,0.05); backdrop-filter: blur(8px); }
+        .stat-card h4 { font-size: 32px; font-weight: 800; color: var(--green); line-height: 1; }
+        .stat-card p { font-size: 10px; font-weight: 800; color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 4px; }
+        .hero-image { display: flex; justify-content: flex-end; }
+        .advisor-card { width: 100%; max-width: 420px; background: white; border-radius: 32px; overflow: hidden; box-shadow: var(--shadow-lg); position: relative; display: flex; flex-direction: column; }
+        .advisor-card img { width: 100%; height: auto; display: block; object-fit: contain; }
+        .advisor-info { background: white; padding: 24px; display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border); }
+
+        /* --- MARQUEE --- */
+        .marquee { background: var(--ink); padding: 18px 0; overflow: hidden; }
+        .marquee-content { display: flex; width: max-content; gap: 60px; animation: scroll 8s linear infinite; white-space: nowrap; }
+        .marquee:hover .marquee-content { animation-play-state: paused; }
+        .marquee-item { color: rgba(255,255,255,0.6); font-size: 14px; font-weight: 600; display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+        .marquee-item::before { content: '✦'; color: var(--green-lt); }
+        @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-33.33%); } }
+
+        /* --- PRICE LIST SECTION --- */
+        .price-table-container { display: flex; flex-direction: column; gap: 12px; margin-top: 40px; }
+        details.model-accordion { background: white; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.02); }
+        details.model-accordion summary { background: var(--bg2); color: var(--green); padding: 18px 24px; font-size: 16px; font-weight: 800; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; transition: all 0.3s; }
+        details.model-accordion summary::-webkit-details-marker { display: none; }
+        details.model-accordion summary::after { content: '▼'; font-size: 12px; transition: transform 0.3s; }
+        details.model-accordion[open] summary::after { transform: rotate(180deg); }
+        details.model-accordion[open] summary { border-bottom: 1px solid var(--border); background: var(--green-dim); }
+        .accordion-content { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+        th { background: var(--green-dim); color: var(--green); padding: 14px; font-weight: 800; text-transform: uppercase; font-size: 10px; letter-spacing: 0.05em; }
+        td { padding: 12px 14px; border-bottom: 1px solid #f3f4f6; font-weight: 600; }
+        tbody tr:not(.model-header) td:first-child { background: #f1f5f9; color: var(--green); border-left: 4px solid var(--green); font-weight: 800; }
+        tr.model-header { background: #f8faf9; }
+        tr.model-header td { color: var(--green); font-weight: 800; font-size: 15px; border-bottom: 2px solid var(--green-lt); padding-top: 20px; }
+        tr.model-header td:first-child { background: #f8faf9; border-left: none; }
+        .price-tag { color: var(--green); font-weight: 700; }
+        .highlight-row { background: #fffdf5; }
+
+        .docs-box { margin-top: 40px; padding: 30px; background: var(--green-xlt); border-radius: 20px; border: 1px dashed var(--green); }
+        .docs-box h4 { color: var(--green); margin-bottom: 15px; font-weight: 800; }
+        .docs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .docs-item { font-size: 13px; color: var(--ink); font-weight: 600; }
+
+        /* --- CALCULATOR & POSTER GENERATOR --- */
+        .section { padding: 100px 0; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 40px; font-weight: 800; letter-spacing: -0.02em; }
+        .calc-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 32px;
+            align-items: start;
+        }
+        .calc-inputs {
+            background: var(--bg2);
+            padding: 30px;
+            border-radius: 32px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            border: 1px solid var(--border);
+        }
+        .input-group label {
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--muted);
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            display: block;
+        }
+        .input-group select, .input-group input {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 16px;
+            font-weight: 600;
+            outline: none;
+            background: #fff;
+        }
+        .action-buttons { display: flex; gap: 10px; margin-top: 10px; }
+        .btn-blue { background: #2563eb; color: #fff; box-shadow: 0 8px 20px -6px rgba(37, 99, 235, 0.4); }
+        .btn-blue:hover { background: #1d4ed8; }
+        .btn-red { background: #ef4444; color: #fff; box-shadow: 0 8px 20px -6px rgba(239, 68, 68, 0.4); }
+        .btn-red:hover { background: #dc2626; }
+
+        /* --- POSTER GENERATOR STYLES (A4 Exact Layout) --- */
+        .poster-wrapper {
+            width: 100%;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            background: var(--bg2);
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            padding: 20px;
+            align-items: flex-start;
+        }
+        .poster-canvas {
+            width: 794px;
+            height: 1123px; /* Exact A4 proportions at 96 DPI */
+            background: #ffffff;
+            position: relative;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            transform-origin: top center;
+            display: block;
+            flex-shrink: 0;
+        }
+        .poster-content {
+            position: relative;
+            z-index: 10;
+            padding: 40px 50px 40px 50px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .p-top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 30px;
+        }
+        .p-tagline {
+            font-size: 16px;
+            font-weight: 800;
+            color: #0B2447;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            letter-spacing: 0.5px;
+        }
+        .p-logo { width: 140px; }
+        .p-title-section {
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 11;
+        }
+        .p-title-main {
+            font-size: 66px;
+            font-weight: 900;
+            line-height: 0.95;
+            color: #0B2447;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+        .p-subtitle {
+            font-size: 20px;
+            color: #1e293b;
+            font-weight: 600;
+            border-left: 5px solid #2563eb;
+            padding-left: 15px;
+            line-height: 1.3;
+        }
+        .p-car-img {
+            position: absolute;
+            right: 10px;
+            top: 150px;
+            width: 380px; 
+            z-index: 20;
+            filter: drop-shadow(0 25px 30px rgba(0,0,0,0.4));
+        }
+        .p-mid-section {
+            display: flex;
+            gap: 30px;
+            margin-top: 10px;
+            position: relative;
+            z-index: 15;
+        }
+        .p-left-col { width: 280px; flex-shrink: 0; }
+        .p-right-col { flex-grow: 1; padding-top: 40px; }
+        .p-lowest-box {
+            background: #0B2447;
+            border-radius: 16px;
+            text-align: center;
+            color: #fff;
+            box-shadow: 0 15px 30px rgba(11,36,71,0.2);
+            margin-bottom: 15px;
+            border: 2px solid #e2e8f0;
+            overflow: hidden;
+        }
+        .pl-top {
+            background: #F5A623;
+            color: #0B2447;
+            font-weight: 900;
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 14px 14px 0 0;
+            margin: 6px 6px 0;
+            text-transform: uppercase;
+        }
+        .pl-mid {
+            padding: 15px;
+            display: flex;
+            align-items: baseline;
+            justify-content: center;
+            line-height: 1;
+        }
+        .pl-mid .rm { font-size: 28px; font-weight: 800; margin-right: 5px; }
+        .pl-mid .val { font-size: 72px; font-weight: 900; color: #ef4444; letter-spacing: -2px; }
+        .pl-bot {
+            background: #F5A623;
+            color: #0B2447;
+            font-weight: 800;
+            padding: 10px;
+            font-size: 14px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 6px;
+        }
+        .p-profile-box {
+            background: #fff;
+            border-radius: 16px;
+            border: 2px solid #2563eb;
+            padding: 12px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+        .p-profile-img {
+            width: 85px;
+            height: 95px;
+            border-radius: 10px;
+            object-fit: cover;
+            background: #f1f5f9;
+        }
+        .p-profile-text h4 { font-size: 20px; font-weight: 900; color: #0B2447; margin-bottom: 2px; }
+        .p-sa-title { font-size: 11px; color: #64748b; font-weight: 700; margin-bottom: 8px; }
+        .p-sa-achieve { font-size: 11px; color: #ef4444; font-weight: 800; line-height: 1.4; }
+        .p-summary-box {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            border: 2px solid #e2e8f0;
+        }
+        .ps-header {
+            background: #2563eb;
+            color: #fff;
+            font-weight: 800;
+            padding: 12px 20px;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .ps-table { width: 100%; border-collapse: collapse; }
+        .ps-table td {
+            padding: 8px 20px;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 14px;
+            color: #0f172a;
+        }
+        .ps-table tr:last-child td { border-bottom: none; }
+        .ps-table td:first-child { font-weight: 700; display: flex; align-items: center; gap: 12px; }
+        .ps-table td:last-child { font-weight: 800; text-align: right; }
+        .ps-icon { 
+            width: 24px; height: 24px; 
+            background: #0B2447; color: #fff; 
+            display: inline-flex; align-items: center; justify-content: center; 
+            border-radius: 6px; font-size: 12px;
+        }
+        .p-tenure-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 20px;
+            margin-top: 15px;
+            margin-bottom: auto;
+        }
+        .pt-box {
+            background: #fff;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+        }
+        .pt-head {
+            background: #0B2447;
+            color: #fff;
+            font-weight: 800;
+            padding: 10px;
+            font-size: 15px;
+            letter-spacing: 1px;
+            display: flex; align-items: center; justify-content: center; gap: 8px;
+        }
+        .pt-body {
+            padding: 15px 10px;
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            flex-grow: 1;
+        }
+        .pt-body .rm { font-size: 18px; font-weight: 800; color: #0B2447; margin-right: 4px; }
+        .pt-body .val { font-size: 42px; font-weight: 900; color: #ef4444; letter-spacing: -1px; }
+        .pt-body .mth { font-size: 14px; font-weight: 700; color: #0f172a; }
+        .pt-foot {
+            background: #F5A623;
+            color: #0B2447;
+            font-size: 13px;
+            font-weight: 800;
+            padding: 10px;
+            display: none;
+            justify-content: center; align-items: center; gap: 6px;
+        }
+        .pt-box.active { border-color: #2563eb; box-shadow: 0 10px 20px rgba(37, 99, 235, 0.15); }
+        .pt-box.active .pt-foot { display: flex; }
+        .p-footer-section {
+            margin-top: 15px;
+            margin-bottom: 0px; 
+        }
+        .pf-cta {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            color: #0B2447;
+            margin-bottom: 15px;
+            padding: 0 20px;
+        }
+        .pf-cta .megaphone { font-size: 32px; }
+        .pf-cta strong { font-size: 18px; font-weight: 800; }
+        .pf-cta div { font-size: 15px; font-weight: 600; line-height: 1.3; }
+        .pf-contact-bar {
+            background: #0B2447;
+            border-radius: 16px;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: #fff;
+        }
+        .whatsapp-badge {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 24px;
+            font-weight: 800;
+        }
+        .whatsapp-badge svg { width: 36px; height: 36px; fill: #22c55e; }
+        .phone-number {
+            font-size: 46px;
+            font-weight: 900;
+            color: #F5A623;
+            letter-spacing: -1px;
+            line-height: 1;
+        }
+
+        /* --- MODELS --- */
+        .model-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+        .model-card { background: white; padding: 30px; border-radius: 24px; text-align: center; border: 1px solid var(--border); transition: 0.3s; position: relative; display: flex; flex-direction: column; justify-content: space-between; }
+        .model-card:hover { border-color: var(--green); transform: translateY(-5px); box-shadow: var(--shadow-md); }
+        .model-card img { height: 100px; object-fit: contain; margin-bottom: 20px; }
+        .model-card h3 { font-size: 22px; font-weight: 800; margin-bottom: 4px; }
+        .model-card .price { color: var(--green); font-weight: 800; font-size: 18px; margin-bottom: 20px; }
+        .badge { position: absolute; top: 15px; right: 15px; background: var(--green-xlt); color: var(--green); font-size: 10px; font-weight: 800; padding: 4px 10px; border-radius: 100px; text-transform: uppercase; }
+
+        /* --- TESTIMONI GAMBAR & ZOOM --- */
+        .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px; }
+        .testi-card { border-radius: 20px; border: 1px solid var(--border); box-shadow: var(--shadow-md); background: white; transition: 0.3s; display: flex; flex-direction: column; overflow: hidden; padding: 0; aspect-ratio: 4/5; cursor: pointer; position: relative; }
+        .testi-card::after { content: '🔍'; position: absolute; top: 15px; right: 15px; background: rgba(0,0,0,0.6); width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 14px; opacity: 0; transition: 0.3s; }
+        .testi-card:hover::after { opacity: 1; }
+        .testi-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-5px); }
+        .testi-card img { width: 100%; height: 100%; object-fit: cover; object-position: center; transition: transform 0.3s ease; }
+        .testi-card:hover img { transform: scale(1.05); }
+
+        /* --- LIGHTBOX (POP-UP PICTURE) --- */
+        .lightbox-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(17, 18, 18, 0.95); z-index: 99999; display: none; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s ease; backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+        .lightbox-overlay.active { display: flex; opacity: 1; }
+        .lightbox-container { position: relative; max-width: 90%; max-height: 85%; display: flex; align-items: center; justify-content: center; }
+        .lightbox-img { max-width: 100%; max-height: 85vh; border-radius: 16px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); border: 2px solid rgba(255,255,255,0.1); transform: scale(0.95); transition: transform 0.3s ease; object-fit: contain; }
+        .lightbox-overlay.active .lightbox-img { transform: scale(1); }
+        .lightbox-close { position: absolute; top: -50px; right: 0; background: var(--green); border: none; font-size: 24px; color: white; width: 40px; height: 40px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,0.15); transition: 0.2s; }
+        .lightbox-close:hover { background: var(--green-lt); transform: scale(1.1); }
+
+        /* --- LOKASI --- */
+        .lokasi-card { max-width: 500px; margin: 0 auto; background: white; padding: 40px; border-radius: 32px; border: 1px solid var(--border); text-align: center; box-shadow: var(--shadow-md); }
+
+        /* --- FOOTER --- */
+        footer { background: var(--ink); color: white; padding: 80px 0 40px; }
+        .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr; gap: 100px; margin-bottom: 80px; }
+        .footer-brand { max-width: 520px; }
+        .footer-logo-box { display: inline-flex; background: #ffffff; padding: 12px 24px; border-radius: 12px; margin-bottom: 30px; }
+        .footer-logo-box img { height: 42px; width: auto; object-fit: contain; }
+        .footer-contact { background: rgba(255,255,255,0.02); padding: 40px; border-radius: 24px; border: 1px solid rgba(255,255,255,0.05); text-align: center; }
+        .social-links { display: flex; gap: 12px; margin-top: 24px; justify-content: center; }
+        .social-links a { background: rgba(255,255,255,0.1); color: white; width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-radius: 50%; text-decoration: none; transition: 0.3s; }
+        .social-links a:hover { background: var(--green); transform: translateY(-3px); }
+        .social-links svg { width: 20px; height: 20px; fill: currentColor; }
+
+        /* --- FLOATING ACTIONS --- */
+        @keyframes pulse-green {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        @keyframes promo-scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        .floating-group { position: fixed; bottom: 30px; right: 30px; display: flex; flex-direction: column; align-items: flex-end; gap: 15px; z-index: 1001; }
+        .share-btn { background: white; width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--ink); box-shadow: 0 10px 20px rgba(0,0,0,0.1); cursor: pointer; border: 1px solid var(--border); transition: 0.3s; }
+        .share-btn:hover { transform: rotate(-15deg); color: var(--green); }
+        .wa-float { background: #25D366; height: 60px; width: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; text-decoration: none; box-shadow: 0 10px 25px rgba(37,211,102,0.4); transition: transform 0.3s; animation: pulse-green 2s infinite; }
+        .wa-float:hover { transform: scale(1.1) translateY(-5px); }
+        .floating-group svg { width: 26px; height: 26px; }
+
+        /* --- TOAST NOTIFICATION --- */
+        .toast-notify {
+            position: fixed; top: 20px; left: 50%; transform: translateX(-50%) translateY(-100px);
+            background: rgba(17, 18, 18, 0.9); color: white; padding: 12px 24px;
+            border-radius: 100px; font-size: 13px; font-weight: 600; font-family: var(--sans);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2); backdrop-filter: blur(10px);
+            z-index: 9999; display: flex; align-items: center; gap: 10px;
+            opacity: 0; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .toast-notify.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+
+        /* --- SALES NOTIFICATION --- */
+        .sales-notify { position: fixed; bottom: 100px; left: -400px; background: var(--green); padding: 14px 18px; border-radius: 12px; box-shadow: 0 10px 25px rgba(26,107,58,0.4); display: flex; align-items: center; gap: 12px; z-index: 998; transition: 0.6s cubic-bezier(0.16, 1, 0.3, 1); width: 280px; }
+        .sales-notify.show { left: 30px; }
+        .notify-img { width: 50px; height: 50px; object-fit: contain; background: white; border-radius: 8px; padding: 2px; }
+        .notify-content { flex: 1; }
+        .notify-content p { font-size: 12px; margin: 0; color: white; line-height: 1.3; font-weight: 500; }
+        .notify-content p strong { color: #ffcc00; font-weight: 800; }
+        .notify-time { font-size: 10px; color: rgba(255,255,255,0.7); margin-top: 4px; display: block; font-weight: 600;}
+        .notify-close { position: absolute; top: 6px; right: 8px; background: none; border: none; font-size: 14px; color: rgba(255,255,255,0.7); cursor: pointer; padding: 2px 6px; border-radius: 4px; }
+        .notify-close:hover { background: rgba(255,255,255,0.1); color: white; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 992px) {
+            .hero-grid, .calc-container, .footer-grid { grid-template-columns: 1fr; }
+            .hero-content { text-align: center; }
+            .hero-content p, .hero-btns, .hero-stats { margin-left: auto; margin-right: auto; justify-content: center; }
+            .hero-image { justify-content: center; margin-top: 40px; }
+            .footer-brand { text-align: center; margin: 0 auto; }
+        }
+
+        @media (max-width: 768px) {
+            html { scroll-padding-top: 150px; }
+            .promo-banner { padding: 12px 0; font-size: 12px; }
+            .promo-btn { padding: 6px 16px; margin-left: 10px; }
+            .hero { padding: 160px 0 60px; }
+            .menu-toggle { display: block; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; flex-direction: column; padding: 30px; border-bottom: 1px solid var(--border); box-shadow: 0 15px 30px rgba(0,0,0,0.1); text-align: center; gap: 15px; }
+            .nav-links.active { display: flex; }
+            footer { padding: 50px 0 30px; }
+            .footer-grid { gap: 40px; margin-bottom: 40px; }
+            .footer-brand h2 { font-size: 28px; line-height: 1.2; margin-bottom: 12px; }
+            .footer-contact { padding: 30px 20px; }
+            .calc-inputs { padding: 24px !important; gap: 16px !important; }
+            .calc-inputs > div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; gap: 12px !important; }
+            .action-buttons { flex-direction: column; gap: 12px; }
+            .ps-table td:first-child { justify-content: flex-start !important; }
+
+            .sales-notify { bottom: 30px; top: auto; left: -400px; transform: none; width: calc(100% - 115px); max-width: 320px; border-left: none; border-top: none; }
+            .sales-notify.show { left: 15px; }
+
+            /* Responsive Table Logic */
+            .price-table-container table, .price-table-container thead, .price-table-container tbody, .price-table-container th, .price-table-container td, .price-table-container tr { display: block; }
+            .price-table-container thead tr { position: absolute; top: -9999px; left: -9999px; }
+            .price-table-container tr { border: 1px solid #eee; margin-bottom: 15px; border-radius: 12px; overflow: hidden; background: white; }
+            .price-table-container td { border: none; border-bottom: 1px solid #f9f9f9; position: relative; padding-left: 50%; text-align: right; min-height: 45px; display: flex; align-items: center; justify-content: flex-end; }
+            .price-table-container td:before { position: absolute; left: 14px; width: 45%; padding-right: 10px; white-space: nowrap; text-align: left; font-weight: 800; color: var(--muted); font-size: 10px; text-transform: uppercase; }
+            .price-table-container td:nth-of-type(1):before { content: "Varian"; }
+            .price-table-container td:nth-of-type(2):before { content: "Harga OTR"; }
+            .price-table-container td:nth-of-type(3):before { content: "D/Payment"; }
+            .price-table-container td:nth-of-type(4):before { content: "Loan"; }
+            .price-table-container td:nth-of-type(5):before { content: "9 Tahun"; }
+            .price-table-container td:nth-of-type(6):before { content: "Full Loan"; }
+
+            tr.model-header { background: #f8faf9 !important; border-top: 4px solid var(--green) !important; border-bottom: 1px solid var(--border) !important; }
+            tr.model-header td { padding-left: 14px !important; text-align: left !important; color: var(--green) !important; font-size: 18px !important; font-weight: 800 !important; display: block !important; border-left: none !important; }
+            tr.model-header td:before { display: none !important; }
+            tbody tr:not(.model-header) td:first-child { background: #f1f5f9; border-left: none; border-bottom: 2px solid #e2e8f0; justify-content: flex-end; color: var(--green); font-size: 14px; }
+        }
+    </style>
+</head>
+
+<body data-sa-name="SA Perodua Melaka Ekin" data-sa-phone="60132995073" data-sa-branch="Masjid Tanah, Melaka">
+    <!-- Custom Toast Message Container -->
+    <div id="toastNotify" class="toast-notify">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" style="width: 18px; height: 18px;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        <span id="toastMessage">Pautan berjaya disalin!</span>
+    </div>
+
+    <!-- LIGHTBOX OVERLAY FOR TESTIMONIALS -->
+    <div id="lightboxOverlay" class="lightbox-overlay" onclick="closeLightbox(event)">
+        <div class="lightbox-container">
+            <button class="lightbox-close" onclick="closeLightbox(event)">✕</button>
+            <img src="" id="lightboxImg" class="lightbox-img" alt="Zoomed Testimonial Image">
+        </div>
+    </div>
+
+    <header id="header" class="scrolled">
+        <div class="promo-banner">
+            <div class="promo-scroll-content">
+                <span>🎁 Tawaran Rebat & Hadiah Menarik Bulan Ini Bersama SA Ekin!</span>
+                <a href="https://wa.me/60132995073?text=Hi%20Ekin!%20Saya%20layari%20website%20anda%20dan%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20promosi%20Perodua%20terkini.%20Boleh%20bantu%20saya%3F" class="promo-btn wa-link" target="_blank">Tanya Promosi</a>
+            </div>
+        </div>
+        <div class="container nav">
+            <a href="#home" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+                <img src="https://i.ibb.co/MxnJppWq/perodua-logo2.webp" alt="Perodua Logo Rasmi" width="35" height="35" fetchpriority="high" onerror="this.src='https://placehold.co/100x100/1a6b3a/ffffff?text=Perodua'">
+                <span style="font-weight: 800; font-size: 15px; color: var(--ink); letter-spacing: -0.02em; line-height: 1.2;">SA Perodua Melaka Ekin</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Utama</a>
+                <a href="#calculator">Kalkulator</a>
+                <a href="#models">Model</a>
+                <a href="#testimoni">Testimoni</a>
+                <a href="#lokasi">Lokasi</a>
+            </nav>
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Utama">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-tag" id="heroLocation" style="background: var(--green-xlt); color: var(--green); padding: 6px 12px; border-radius: 100px; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; gap: 6px; margin-bottom: 20px;"><span style="width: 8px; height: 8px; background: #22c55e; border-radius: 50%;"></span> Trusted Perodua Sales Consultant Melaka</div>
+                <h1 id="heroTitle">Drive Kereta Baru, <em>Tanpa Stress & Tunggu Lama</em></h1>
+                <p id="heroDesc" style="line-height: 1.6; font-weight: 600; font-size: 15px; margin-bottom: 40px; color: var(--muted);">
+                    Proses cepat, telus dan jujur. Dari permohonan hingga serahan, semuanya under control.
+                </p>
+                <div class="hero-btns">
+                    <a href="#calculator" class="btn btn-green">Kira Ansuran Kereta</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card"><h4>Melaka</h4><p>Kawasan Liputan</p></div>
+                    <div class="stat-card"><h4>24j</h4><p>Proses Pantas</p></div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="advisor-card">
+                    <img src="https://i.ibb.co/WW2dDSgx/perodua-melaka-ekin-sa.webp" id="advisorImgDisplay" alt="Gambar Profil Sales Advisor Perodua Melaka Ekin" width="420" height="550" fetchpriority="high" loading="eager" onerror="this.src='https://placehold.co/420x550/1a6b3a/ffffff?text=SA+Ekin'">
+                    <div class="advisor-info">
+                        <div>
+                            <strong style="font-size: 18px; color: var(--ink);" id="advisorNameDisplay">SA Ekin</strong>
+                            <p style="font-size: 11px; color: var(--green); font-weight: 800;">Official Sales Advisor</p>
+                        </div>
+                        <div style="text-align: right;">
+                            <div style="font-size: 10px; font-weight: 800; color: #22c55e;">Sedia Membantu</div>
+                            <div style="width: 10px; height: 10px; border-radius: 50%; background: #22c55e; margin-left: auto; margin-top: 4px; box-shadow: 0 0 12px #22c55e;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee">
+        <div class="marquee-content">
+            <div class="marquee-item">Kelulusan 24 Jam</div>
+            <div class="marquee-item">Semakan Kelayakan Percuma</div>
+            <div class="marquee-item">Tanpa Deposit (T&C)</div>
+            <div class="marquee-item">Skim Graduan Tersedia</div>
+            <div class="marquee-item">Trade-in Harga Tinggi</div>
+            <div class="marquee-item">Stok Cepat & Dipercayai</div>
+            <div class="marquee-item">Kelulusan 24 Jam</div>
+            <div class="marquee-item">Semakan Kelayakan Percuma</div>
+            <div class="marquee-item">Tanpa Deposit (T&C)</div>
+            <div class="marquee-item">Skim Graduan Tersedia</div>
+            <div class="marquee-item">Trade-in Harga Tinggi</div>
+        </div>
+    </div>
+
+    <!-- POSTER SENARAI HARGA & BLOK WHATSAPP MERAH -->
+    <section class="section" id="katalog" style="padding-bottom: 0;">
+        <div class="container">
+            <div class="section-header" style="margin-bottom: 20px;">
+                <span>Senarai Harga Terkini</span>
+                <h2>Katalog Harga Perodua</h2>
+                <p style="margin-top: 10px; color: var(--muted);">Semak anggaran ansuran bulanan untuk 9 tahun bagi pilihan deposit 10% atau Full Loan bersama SA Ekin.</p>
+                
+                <!-- Blok Butang Merah WhatsApp -->
+                <div style="margin-top: 24px; display: flex; justify-content: center;">
+                    <a href="https://wa.me/60132995073?text=Hi%20Ekin!%20Nak%20tanya%20macam%20mana%20nak%20dapat%20kereta%20cepat%20macam%20testimoni%20tu." target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 16px; background: #ef4444; color: #ffffff; padding: 16px 28px; border-radius: 16px; text-decoration: none; font-weight: 800; font-size: 16px; line-height: 1.4; text-align: left; max-width: 480px; box-shadow: 0 10px 25px -5px rgba(239, 68, 68, 0.4); transition: transform 0.3s, background 0.3s;">
+                        <svg viewBox="0 0 24 24" width="36" height="36" fill="currentColor" style="flex-shrink: 0;">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.018 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.433h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+                        </svg>
+                        <span>Nak Dapat Kereta Cepat Macam Testimoni kat Bawah?. Cepat-cepat wasap Saya Sekarang</span>
+                    </a>
+                </div>
+
+                <!-- Imej Poster Senarai Harga -->
+                <img src="https://i.ibb.co/pvZc4VTq/poster-kereta.webp" id="priceListImg" alt="Senarai Harga Rasmi Perodua" style="width: 100%; max-width: 600px; height: auto; border-radius: 16px; margin-top: 24px; box-shadow: var(--shadow-md); border: 1px solid var(--border); display: inline-block;" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/600x400/1a6b3a/ffffff?text=Senarai+Harga+Perodua'">
+            </div>
+        </div>
+    </section>
+
+    <!-- KALKULATOR & POSTER ANSURAN -->
+    <section class="section" id="calculator">
+        <div class="container">
+            <div class="section-header">
+                <span>Bina Sebut Harga</span>
+                <h2>Kalkulator &amp; Poster Ansuran</h2>
+                <p style="margin-top:10px;color:var(--muted)">Hasilkan poster sebut harga rasmi (Saiz A4) mengikut format profesional.</p>
+            </div>
+
+            <div class="calc-container">
+                <!-- Input Form -->
+                <div class="calc-inputs">
+                    <div style="background: var(--bg2); padding: 15px; border-radius: 12px; border-left: 4px solid var(--green); margin-bottom: 5px;">
+                        <h4 style="color: var(--ink); font-weight: 800; font-size: 14px;">Maklumat Pengiraan</h4>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                        <div class="input-group">
+                            <label>Pilih Model (Rujukan Imej)</label>
+                            <select id="carModel" onchange="updateModelData()">
+                                <option value="axia">Perodua Axia</option>
+                                <option value="bezza">Perodua Bezza</option>
+                                <option value="myvi" selected>Perodua Myvi</option>
+                                <option value="ativa">Perodua Ativa</option>
+                                <option value="alza">Perodua Alza</option>
+                                <option value="aruz">Perodua Aruz</option>
+                                <option value="traz">Perodua Traz</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>Nama Model (Paparan Poster)</label>
+                            <input type="text" id="variantName" value="PERODUA MYVI 1.5 AV" oninput="updatePoster()">
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                        <div class="input-group">
+                            <label>Harga Kereta (RM)</label>
+                            <input type="number" id="carPrice" value="62061" oninput="updatePoster()">
+                        </div>
+                        <div class="input-group">
+                            <label>Rebate (RM)</label>
+                            <input type="number" id="rebate" value="0" oninput="updatePoster()">
+                        </div>
+                    </div>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                        <div class="input-group">
+                            <label>Downpayment Selepas Rebate (RM)</label>
+                            <input type="number" id="downpayment" value="6261" oninput="updatePoster()">
+                        </div>
+                        <div class="input-group">
+                            <label>Insuran Anggaran (RM)</label>
+                            <input type="number" id="insurance" value="1800" oninput="updatePoster()">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Kadar Faedah / Interest Rate (%)</label>
+                        <input type="number" id="interest" value="3.0" step="0.1" oninput="updatePoster()">
+                    </div>
+
+                    <div class="action-buttons">
+                        <button onclick="downloadPoster('jpeg')" class="btn btn-blue" style="flex:1; justify-content:center;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                            Muat Turun JPEG
+                        </button>
+                        <button onclick="downloadPoster('pdf')" class="btn btn-red" style="flex:1; justify-content:center;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right:8px;"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                            Muat Turun PDF
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Poster Preview -->
+                <div class="poster-wrapper" id="posterPreviewWrapper">
+                    <div id="posterCanvas" class="poster-canvas">
+                        <div class="poster-content">
+                            <!-- Header -->
+                            <div class="p-top-bar">
+                                <div class="p-tagline">ANGGARAN LOAN</div>
+                                <img src="https://i.ibb.co/MxnJppWq/perodua-logo2.webp" class="p-logo" alt="Perodua">
+                            </div>
+
+                            <!-- Title -->
+                            <div class="p-title-section">
+                                <h1 id="pTitleMain" class="p-title-main">PERODUA<br>MYVI 1.5 AV</h1>
+                                <div class="p-subtitle">Kereta Impian Anda,<br>Mudah &amp; Pantas</div>
+                            </div>
+
+                            <!-- Car Image (Absolute Positioned) -->
+                            <img id="pCarImg" src="https://i.ibb.co/3Y7Jc11M/myvi-perodua-faizah-ipoh.webp" class="p-car-img" alt="Car">
+
+                            <!-- Mid Grid -->
+                            <div class="p-mid-section">
+                                <div class="p-left-col">
+                                    <div class="p-lowest-box">
+                                        <div class="pl-top">BULANAN SERENDAH</div>
+                                        <div class="pl-mid"><span class="rm">RM</span><span class="val" id="pMinPay">666</span></div>
+                                        <div style="font-size:16px; font-weight:800; text-align:right; padding-right:20px; margin-top:-10px; margin-bottom:10px;">/sebulan</div>
+                                        <div class="pl-bot">⭐ Bayaran paling rendah</div>
+                                    </div>
+
+                                    <div class="p-profile-box">
+                                        <img id="pSaImg" src="https://i.ibb.co/LK2DLhg/sa-ekin-head.jpg" class="p-profile-img" alt="SA">
+                                        <div class="p-profile-text">
+                                            <h4 id="pSaName">Faizah</h4>
+                                            <div class="p-sa-title">Perodua Sales Advisor</div>
+                                            <div class="p-sa-achieve">Pakar Loan Perodua.<br>Servis Terbaik &amp;<br>Mudah Lulus Loan</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="p-right-col">
+                                    <div class="p-summary-box">
+                                        <div class="ps-header">RINGKASAN KIRAAN LOAN</div>
+                                        <table class="ps-table">
+                                            <tbody>
+                                                <tr>
+                                                    <td><span class="ps-icon">🚗</span> Harga Kereta</td>
+                                                    <td id="pHarga">RM62,061</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="ps-icon">🏷️</span> Rebate</td>
+                                                    <td id="pRebateVal">RM0</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="ps-icon">💳</span> Downpayment selepas Rebate</td>
+                                                    <td id="pDpVal">RM6,261</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="ps-icon">🛡️</span> Insuran (Anggaran)</td>
+                                                    <td id="pInsVal">RM1,800</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="ps-icon">📄</span> Jumlah Loan (Anggaran)</td>
+                                                    <td id="pLoanVal">RM57,600</td>
+                                                </tr>
+                                                <tr>
+                                                    <td><span class="ps-icon">%</span> Kadar Faedah (Anggaran)</td>
+                                                    <td id="pRateVal" style="color: #ef4444;">3.0%</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Tenure Boxes -->
+                            <div class="p-tenure-grid">
+                                <div class="pt-box active" id="box9">
+                                    <div class="pt-head">📅 9 TAHUN</div>
+                                    <div class="pt-body"><span class="rm">RM</span><span class="val" id="p9yr">677</span><span class="mth">/bulan</span></div>
+                                    <div class="pt-foot">⭐ Bayaran paling rendah</div>
+                                </div>
+                                <div class="pt-box" id="box7">
+                                    <div class="pt-head">📅 7 TAHUN</div>
+                                    <div class="pt-body"><span class="rm">RM</span><span class="val" id="p7yr">833</span><span class="mth">/bulan</span></div>
+                                </div>
+                                <div class="pt-box" id="box5">
+                                    <div class="pt-head">📅 5 TAHUN</div>
+                                    <div class="pt-body"><span class="rm">RM</span><span class="val" id="p5yr">1,104</span><span class="mth">/bulan</span></div>
+                                </div>
+                            </div>
+
+                            <!-- Footer -->
+                            <div class="p-footer-section">
+                                <div class="pf-cta">
+                                    <span class="megaphone">📢</span>
+                                    <div>
+                                        <strong>Semak Kelayakan Hari Ini</strong><br>
+                                        Nikmati promosi terkini selagi masih ditawarkan.
+                                    </div>
+                                </div>
+                                <div class="pf-contact-bar">
+                                    <div class="whatsapp-badge">
+                                        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.018 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.433h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path></svg>
+                                        Tanya Kami Di WhatsApp
+                                    </div>
+                                    <div class="phone-number" id="pPhoneDisplay">013 299 5073</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODELS -->
+    <section class="section" id="models" style="background: var(--bg2);">
+        <div class="container">
+            <div class="section-header"><span>Pilihan Terbaik Rakyat Malaysia</span><h2>Lineup Kereta Perodua</h2></div>
+            <div class="model-grid">
+                <div class="model-card"><span class="badge">Best Seller</span><img src="https://i.ibb.co/rGv9h6fV/BEZZA-perodua-faizah-ipoh.webp" alt="Perodua Bezza" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Bezza'"><h3>Bezza</h3><p class="price">RM 36k - 52k</p><button class="btn btn-outline" onclick="selectModel('bezza')">Pilih Bezza</button></div>
+                <div class="model-card"><span class="badge">Sangat Ekonomi</span><img src="https://i.ibb.co/n8j8J05Y/axia-perodua-faizah-ipoh.webp" alt="Perodua Axia" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Axia'"><h3>Axia</h3><p class="price">RM 40k - 52k</p><button class="btn btn-outline" onclick="selectModel('axia')">Pilih Axia</button></div>
+                <div class="model-card"><span class="badge">Ikonik</span><img src="https://i.ibb.co/3Y7Jc11M/myvi-perodua-faizah-ipoh.webp" alt="Perodua Myvi" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Myvi'"><h3>Myvi</h3><p class="price">RM 50k - 62k</p><button class="btn btn-outline" onclick="selectModel('myvi')">Pilih Myvi</button></div>
+                <div class="model-card"><span class="badge">SUV Pintar</span><img src="https://i.ibb.co/nMzgT7xr/ativa-perodua-faizah-ipoh.webp" alt="Perodua Ativa" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Ativa'"><h3>Ativa</h3><p class="price">RM 64k - 76k</p><button class="btn btn-outline" onclick="selectModel('ativa')">Pilih Ativa</button></div>
+                <div class="model-card"><span class="badge">MPV Premium</span><img src="https://i.ibb.co/rfMcpDr7/alza-perodua-faizah-ipoh.webp" alt="Perodua Alza" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Alza'"><h3>Alza</h3><p class="price">RM 65k - 79k</p><button class="btn btn-outline" onclick="selectModel('alza')">Pilih Alza</button></div>
+                <div class="model-card"><span class="badge">7-Seater</span><img src="https://i.ibb.co/C5fDKGdd/aruz-perodua-faizah-ipoh.webp" alt="Perodua Aruz" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Aruz'"><h3>Aruz</h3><p class="price">RM 75k - 81k</p><button class="btn btn-outline" onclick="selectModel('aruz')">Pilih Aruz</button></div>
+                <div class="model-card"><span class="badge">Eksklusif</span><img src="https://i.ibb.co/N2kXf7zK/traz3-bg.png" alt="Perodua Traz" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=Traz'"><h3>Traz</h3><p class="price">RM 78k - 85k</p><button class="btn btn-outline" onclick="selectModel('traz')">Pilih Traz</button></div>
+                <div class="model-card"><span class="badge">1st EV</span><img src="https://i.ibb.co/jZ4NQYwG/perodua-200x120.png" alt="Perodua QV-E" width="200" height="120" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/200x120/1a6b3a/ffffff?text=QV-E'"><h3>QV-E</h3><p class="price">RM 79k</p><button class="btn btn-outline" onclick="selectModel('qve')">Pilih QV-E</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="section" id="testimoni">
+        <div class="container">
+            <div class="section-header">
+                <span>Galeri Kegembiraan Pelanggan</span>
+                <h2>Antara Pelanggan Kami</h2>
+                <p style="margin-top: 10px; color: var(--muted);">Klik pada gambar di bawah untuk melihat kepuasan dan kebahagiaan para pelanggan SA Ekin.</p>
+            </div>
+            <div class="testi-grid">
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/5WYtwXTd/perodua-melaka-ekin-1.webp')">
+                    <img src="https://i.ibb.co/5WYtwXTd/perodua-melaka-ekin-1.webp" alt="Pelanggan Perodua Melaka Ekin 1" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+1'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/BV1ssZmc/perodua-melaka-ekin-2.webp')">
+                    <img src="https://i.ibb.co/BV1ssZmc/perodua-melaka-ekin-2.webp" alt="Pelanggan Perodua Melaka Ekin 2" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+2'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/QjMDBKjH/perodua-melaka-ekin-3.webp')">
+                    <img src="https://i.ibb.co/QjMDBKjH/perodua-melaka-ekin-3.webp" alt="Pelanggan Perodua Melaka Ekin 3" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+3'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/twwx0fd8/perodua-melaka-ekin-4.webp')">
+                    <img src="https://i.ibb.co/twwx0fd8/perodua-melaka-ekin-4.webp" alt="Pelanggan Perodua Melaka Ekin 4" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+4'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/1fm4SPFD/perodua-melaka-ekin-5.webp')">
+                    <img src="https://i.ibb.co/1fm4SPFD/perodua-melaka-ekin-5.webp" alt="Pelanggan Perodua Melaka Ekin 5" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+5'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/qL1Stm8w/perodua-melaka-ekin-6.webp')">
+                    <img src="https://i.ibb.co/qL1Stm8w/perodua-melaka-ekin-6.webp" alt="Pelanggan Perodua Melaka Ekin 6" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+6'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/S45DRb6g/perodua-melaka-ekin-7.webp')">
+                    <img src="https://i.ibb.co/S45DRb6g/perodua-melaka-ekin-7.webp" alt="Pelanggan Perodua Melaka Ekin 7" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+7'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/TD58t5NP/perodua-melaka-ekin-8.webp')">
+                    <img src="https://i.ibb.co/TD58t5NP/perodua-melaka-ekin-8.webp" alt="Pelanggan Perodua Melaka Ekin 8" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+8'">
+                </div>
+                <div class="testi-card" onclick="openLightbox('https://i.ibb.co/7JhPzk2f/perodua-melaka-ekin-9.webp')">
+                    <img src="https://i.ibb.co/7JhPzk2f/perodua-melaka-ekin-9.webp" alt="Pelanggan Perodua Melaka Ekin 9" width="400" height="500" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/400x500/1a6b3a/ffffff?text=Pelanggan+9'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: LOKASI CAWANGAN -->
+    <section class="section" id="lokasi" style="background: var(--bg2);">
+        <div class="container">
+            <div class="lokasi-card">
+                <h3 id="locTitle" style="font-size: 28px; margin-bottom: 8px; color: var(--green);">Bilik Pameran Perodua Melaka</h3>
+                <p id="locDesc" style="color: var(--muted); margin-bottom: 32px; font-weight: 600;">LOT 120, JALAN SOLOK DUKU,<br>Kampung Solok Duku, 78300 Masjid Tanah, Melaka</p>
+                <a href="https://share.google/wevRcPs7wUALfj1wR" id="locMapBtn" target="_blank" rel="noopener noreferrer" class="btn btn-green maps-link" style="width: 100%; height: 60px; font-size: 16px; box-shadow: 0 10px 25px rgba(26, 107, 58, 0.2);">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 12px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    Buka Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo-box">
+                        <img src="https://i.ibb.co/MxnJppWq/perodua-logo2.webp" alt="Perodua Logo Rasmi" width="42" height="42" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/100x100/1a6b3a/ffffff?text=Perodua'">
+                    </div>
+                    <h2 style="font-size: 36px; font-weight: 800; margin-bottom: 16px;">Urusan Beli Kereta Jadi Mudah.</h2>
+                    <p id="footerBrand" style="color: rgba(255,255,255,0.4);">SA Perodua Melaka Ekin.</p>
+                </div>
+                <div class="footer-contact">
+                    <p id="footerPhone" style="font-size: 28px; font-weight: 800; margin-bottom: 16px;">+60 13-299 5073</p>
+                    <a href="https://wa.me/60132995073?text=Hi%20Ekin!%20Saya%20layari%20website%20anda%20dan%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20promosi%20Perodua%20terkini.%20Boleh%20bantu%20saya%3F" class="btn btn-green wa-link" style="width: 100%;" target="_blank">WhatsApp SA Sekarang</a>
+
+                    <div class="social-links">
+                        <a href="https://www.tiktok.com/@ekinperodua1" id="tiktokLink" target="_blank" rel="noopener noreferrer" title="TikTok">
+                            <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4 a4.85 4.85 0 0 1-1-.1z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div style="border-top: 1px solid rgba(255,255,255,0.06); padding-top: 40px; text-align: center; font-size: 12px; color: rgba(255,255,255,0.3);">© 2026 Hak Cipta Terpelihara. SA Perodua Melaka Ekin</div>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTIONS -->
+    <div class="floating-group">
+        <button class="share-btn" onclick="shareWebsite()" title="Kongsi Laman Web">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+        </button>
+        <a href="https://wa.me/60132995073?text=Hi%20Ekin!%20Saya%20layari%20website%20anda%20dan%20berminat%20nak%20tahu%20lebih%20lanjut%20tentang%20promosi%20Perodua%20terkini.%20Boleh%20bantu%20saya%3F" class="wa-float wa-link" target="_blank" rel="noopener noreferrer" title="WhatsApp Ekin">
+            <img src="https://i.ibb.co/WW2dDSgx/perodua-melaka-ekin-sa.webp" alt="WhatsApp SA" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; border: 2px solid white;" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/100x100/1a6b3a/ffffff?text=Ekin'">
+        </a>
+    </div>
+
+    <!-- SALES NOTIFICATION POPUP -->
+    <div id="salesNotify" class="sales-notify">
+        <button class="notify-close" onclick="closeNotify()">✕</button>
+        <img src="https://i.ibb.co/3Y7Jc11M/myvi-perodua-faizah-ipoh.webp" id="notifyImg" class="notify-img" alt="Kereta Perodua" width="50" height="50" loading="lazy" decoding="async" onerror="this.src='https://placehold.co/100x100/1a6b3a/ffffff?text=Myvi'">
+        <div class="notify-content">
+            <p id="notifyText"><strong>Faizal</strong><br>lulus loan Myvi 1.5 AV</p>
+            <span class="notify-time" id="notifyTime">Baru sahaja</span>
+        </div>
+    </div>
+
+    <script>
+        const carData = {
+            axia: { name: "Perodua Axia", price: 38600, base: 443, img: "https://i.ibb.co/n8j8J05Y/axia-perodua-faizah-ipoh.webp", dp: 3860, defVar: "PERODUA AXIA 1.0 G" },
+            bezza: { name: "Perodua Bezza", price: 43700, base: 450, img: "https://i.ibb.co/rGv9h6fV/BEZZA-perodua-faizah-ipoh.webp", dp: 4370, defVar: "PERODUA BEZZA 1.3 X" },
+            myvi: { name: "Perodua Myvi", price: 62061, base: 530, img: "https://i.ibb.co/3Y7Jc11M/myvi-perodua-faizah-ipoh.webp", dp: 6261, defVar: "PERODUA MYVI 1.5 AV" },
+            ativa: { name: "Perodua Ativa", price: 73000, base: 690, img: "https://i.ibb.co/nMzgT7xr/ativa-perodua-faizah-ipoh.webp", dp: 7300, defVar: "PERODUA ATIVA 1.0 H" },
+            alza: { name: "Perodua Alza", price: 78137, base: 690, img: "https://i.ibb.co/rfMcpDr7/alza-perodua-faizah-ipoh.webp", dp: 7813, defVar: "PERODUA ALZA 1.5 AV" },
+            aruz: { name: "Perodua Aruz", price: 72900, base: 800, img: "https://i.ibb.co/C5fDKGdd/aruz-perodua-faizah-ipoh.webp", dp: 7290, defVar: "PERODUA ARUZ 1.5 X" },
+            traz: { name: "Perodua Traz", price: 78725, base: 788, img: "https://i.ibb.co/CKPT4k0D/perodua-faizah-traz-ipoh.webp", dp: 7872, defVar: "PERODUA TRAZ 1.5 X" }
+        };
+
+        const notifications = [
+            { text: "<strong>Zulhelmi (Alor Gajah)</strong><br>baru hantar dokumen Bezza 1.3 AV", img: carData.bezza.img, time: "2 jam lepas" },
+            { text: "<strong>Amira (Masjid Tanah)</strong><br>lulus full loan Axia 1.0 AV tanpa deposit", img: carData.axia.img, time: "Baru sahaja" },
+            { text: "<strong>Pn. Maznah (Melaka Tengah)</strong><br>sedang sign agreement Myvi 1.5 AV", img: carData.myvi.img, time: "Semalam" },
+            { text: "<strong>Tengku Farhan (Jasin)</strong><br>baru booking Ativa 1.0 AV (2-Tone)", img: carData.ativa.img, time: "4 jam lepas" },
+            { text: "<strong>En. Sham (Klebang)</strong><br>trade-in Saga lama untuk Alza 1.5 AV", img: carData.alza.img, time: "2 hari lepas" },
+            { text: "<strong>Cik Nabila (Bukit Baru)</strong><br>baru submit dokumen online Aruz 1.5 AV", img: carData.aruz.img, time: "15 minit lepas" },
+            { text: "<strong>Farish (Ayer Keroh)</strong><br>selesai urusan penyerahan kunci Bezza 1.0 G", img: carData.bezza.img, time: "Pagi tadi" },
+            { text: "<strong>Haziq (Sungai Udang)</strong><br>terima mesej kelulusan bank Myvi 1.5 AV", img: carData.myvi.img, time: "3 hari lepas" },
+            { text: "<strong>Adlina (Cheng)</strong><br>hantar dokumen online untuk Myvi 1.5 H", img: carData.myvi.img, time: "1 hari lepas" },
+            { text: "<strong>Suresh (Masjid Tanah)</strong><br>berjaya lulus pembiayaan Alza 1.5 H kadar rendah", img: carData.alza.img, time: "Baru sahaja" }
+        ];
+
+        let notifyInterval;
+        function showNotification() {
+            const popup = document.getElementById('salesNotify');
+            if(popup && !popup.classList.contains('show')) {
+                const randomNotif = notifications[Math.floor(Math.random() * notifications.length)];
+                document.getElementById('notifyImg').src = randomNotif.img;
+                document.getElementById('notifyText').innerHTML = randomNotif.text;
+                document.getElementById('notifyTime').innerText = randomNotif.time;
+
+                popup.classList.add('show');
+                setTimeout(() => { popup.classList.remove('show'); }, 5000);
+            }
+        }
+        function closeNotify() { document.getElementById('salesNotify').classList.remove('show'); }
+
+        function startNotifySystem() {
+            setTimeout(showNotification, 3000); 
+            notifyInterval = setInterval(() => {
+                setTimeout(showNotification, Math.random() * 10000); 
+            }, 15000);
+        }
+
+        window.addEventListener('load', () => {
+            if (window.requestIdleCallback) {
+                window.requestIdleCallback(() => startNotifySystem(), { timeout: 2000 });
+            } else {
+                setTimeout(startNotifySystem, 2000);
+            }
+        });
+
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.getElementById('navLinks');
+
+        menuToggle.addEventListener('click', () => { 
+            const isActive = navLinks.classList.toggle('active'); 
+            menuToggle.innerText = isActive ? '✕' : '☰'; 
+        });
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (navLinks.classList.contains('active')) {
+                    navLinks.classList.remove('active');
+                    menuToggle.innerText = '☰';
+                }
+            });
+        });
+
+        function showToast() {
+            const toast = document.getElementById('toastNotify');
+            toast.classList.add('show');
+            setTimeout(() => { toast.classList.remove('show'); }, 3000);
+        }
+
+        async function shareWebsite() {
+            const name = document.body.getAttribute('data-sa-name') || 'SA Ekin';
+            if (navigator.share) { 
+                try { 
+                    await navigator.share({ 
+                        title: name + ' Perodua', 
+                        text: 'Dapatkan kereta Perodua idaman anda dengan ' + name + '. Proses mudah dan pantas!', 
+                        url: window.location.href 
+                    }); 
+                } catch (err) { console.log(err); } 
+            } else { 
+                const dummy = document.createElement('input');
+                document.body.appendChild(dummy);
+                dummy.value = window.location.href;
+                dummy.select();
+                document.execCommand('copy');
+                document.body.removeChild(dummy);
+                showToast(); 
+            }
+        }
+
+        // --- SISTEM LIGHTBOX UNTUK POP-UP BESAR (TESTIMONI) ---
+        function openLightbox(imgSrc) {
+            const overlay = document.getElementById('lightboxOverlay');
+            const targetImg = document.getElementById('lightboxImg');
+            targetImg.src = imgSrc;
+            overlay.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox(event) {
+            if (event.target.id === 'lightboxOverlay' || event.target.className === 'lightbox-close' || event.target.id === 'lightboxImg') {
+                const overlay = document.getElementById('lightboxOverlay');
+                overlay.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Responsive scaling for poster preview (Ensures exact A4 ratio visually)
+        function scalePoster() {
+            const wrapper = document.getElementById('posterPreviewWrapper');
+            const canvas = document.getElementById('posterCanvas');
+            if (wrapper && canvas) {
+                const computedStyle = window.getComputedStyle(wrapper);
+                const paddingX = parseFloat(computedStyle.paddingLeft) + parseFloat(computedStyle.paddingRight);
+                const paddingY = parseFloat(computedStyle.paddingTop) + parseFloat(computedStyle.paddingBottom);
+                const wrapperWidth = wrapper.clientWidth - paddingX; 
+                const scale = Math.min(1, wrapperWidth / 794);
+
+                canvas.style.transform = `scale(${scale})`;
+                canvas.style.transformOrigin = 'top center';
+                wrapper.style.height = `${(1123 * scale) + paddingY}px`;
+            }
+        }
+        window.addEventListener("resize", scalePoster);
+        window.addEventListener("load", scalePoster);
+
+        function formatRM(num) {
+            return "RM" + Math.round(num).toLocaleString('en-US');
+        }
+
+        // Update Inputs when Model changes
+        function updateModelData() {
+            const selEl = document.getElementById("carModel");
+            if (!selEl) return;
+            const sel = selEl.value;
+            const data = carData[sel];
+            if (data) {
+                let defaultVar = `PERODUA ${sel.toUpperCase()}`;
+                if (sel === 'axia') defaultVar = 'PERODUA AXIA 1.0 G';
+                if (sel === 'bezza') defaultVar = 'PERODUA BEZZA 1.3 X';
+                if (sel === 'myvi') defaultVar = 'PERODUA MYVI 1.5 AV';
+                if (sel === 'ativa') defaultVar = 'PERODUA ATIVA 1.0 H';
+                if (sel === 'alza') defaultVar = 'PERODUA ALZA 1.5 AV';
+                if (sel === 'aruz') defaultVar = 'PERODUA ARUZ 1.5 X';
+                if (sel === 'traz') defaultVar = 'PERODUA TRAZ 1.5 X';
+
+                document.getElementById("variantName").value = defaultVar;
+                document.getElementById("carPrice").value = data.price;
+                document.getElementById("downpayment").value = Math.round(data.price * 0.1);
+                document.getElementById("pCarImg").src = data.img;
+                updatePoster();
+            }
+        }
+
+        // Core calculation and poster update logic
+        function updatePoster() {
+            const vNameEl = document.getElementById("variantName");
+            if (!vNameEl) return;
+            const vName = vNameEl.value;
+            const price = parseFloat(document.getElementById("carPrice").value) || 0;
+            const rebate = parseFloat(document.getElementById("rebate").value) || 0;
+            const dp = parseFloat(document.getElementById("downpayment").value) || 0;
+            const ins = parseFloat(document.getElementById("insurance").value) || 0;
+            const rate = parseFloat(document.getElementById("interest").value) || 0;
+            const rateDec = rate / 100;
+
+            // Format Title (First word on first line, rest on second line)
+            let formattedTitle = vName.toUpperCase();
+            let words = formattedTitle.split(" ");
+            if (words.length > 1) {
+                formattedTitle = words[0] + "<br>" + words.slice(1).join(" ");
+            }
+            document.getElementById("pTitleMain").innerHTML = formattedTitle;
+
+            // Set SA Phone
+            let saPhone = document.body.getAttribute("data-sa-phone") || "60132995073";
+            if (saPhone.startsWith("6")) saPhone = saPhone.substring(1);
+            saPhone = saPhone.replace(/(\d{3})(\d{3})(\d{4})/, "$1 $2 $3");
+            document.getElementById("pPhoneDisplay").innerText = saPhone;
+
+            // Set SA Name
+            let saName = document.body.getAttribute("data-sa-name") || "Faizah";
+            document.getElementById("pSaName").innerText = saName;
+
+            // Set SA Image
+            let saImg = document.body.getAttribute("data-sa-img");
+            if (saImg) {
+                document.getElementById("pSaImg").src = saImg;
+            }
+
+            // Loan = (Harga - Rebate) - Downpayment + Insuran
+            const netPrice = price - rebate;
+            const loanAmount = netPrice - dp + ins;
+
+            document.getElementById("pHarga").innerText = formatRM(price);
+            document.getElementById("pRebateVal").innerText = formatRM(rebate);
+            document.getElementById("pDpVal").innerText = formatRM(dp);
+            document.getElementById("pInsVal").innerText = formatRM(ins);
+            document.getElementById("pLoanVal").innerText = formatRM(loanAmount);
+            document.getElementById("pRateVal").innerText = rate.toFixed(1) + "%";
+
+            // Calculate Installments
+            let m9 = 0, m7 = 0, m5 = 0;
+            if (loanAmount > 0) {
+                m9 = (loanAmount + (loanAmount * rateDec * 9)) / 108;
+                m7 = (loanAmount + (loanAmount * rateDec * 7)) / 84;
+                m5 = (loanAmount + (loanAmount * rateDec * 5)) / 60;
+            }
+
+            document.getElementById("p9yr").innerText = Math.round(m9).toLocaleString();
+            document.getElementById("p7yr").innerText = Math.round(m7).toLocaleString();
+            document.getElementById("p5yr").innerText = Math.round(m5).toLocaleString();
+            document.getElementById("pMinPay").innerText = Math.round(m9).toLocaleString();
+        }
+
+        async function downloadPoster(type) {
+            const canvasEl = document.getElementById("posterCanvas");
+            const currentTransform = canvasEl.style.transform;
+            canvasEl.style.transform = 'none';
+
+            showCustomToast("Menjana poster (Saiz A4), sila tunggu...");
+
+            try {
+                const canvas = await html2canvas(canvasEl, {
+                    scale: 2,
+                    useCORS: true,
+                    backgroundColor: '#ffffff'
+                });
+
+                const vName = document.getElementById("variantName").value.replace(/\s+/g, '-');
+                const fileName = `SebutHarga_${vName}`;
+
+                if (type === 'jpeg') {
+                    const link = document.createElement('a');
+                    link.download = fileName + '.jpg';
+                    link.href = canvas.toDataURL('image/jpeg', 0.9);
+                    link.click();
+                    showCustomToast("JPEG berjaya dimuat turun!");
+                } else if (type === 'pdf') {
+                    const imgData = canvas.toDataURL('image/jpeg', 0.9);
+                    const { jsPDF } = window.jspdf;
+
+                    const pdf = new jsPDF({
+                        orientation: 'portrait',
+                        unit: 'px',
+                        format: [794, 1123]
+                    });
+
+                    pdf.addImage(imgData, 'JPEG', 0, 0, 794, 1123);
+                    pdf.save(fileName + '.pdf');
+                    showCustomToast("PDF berjaya dimuat turun!");
+                }
+            } catch (error) {
+                console.error("Error generating poster:", error);
+                showCustomToast("Ralat menjana poster. Sila cuba lagi.");
+            } finally {
+                canvasEl.style.transform = currentTransform;
+            }
+        }
+
+        function showCustomToast(msg) {
+            let toast = document.createElement("div");
+            toast.textContent = msg;
+            toast.style.position = "fixed";
+            toast.style.bottom = "40px";
+            toast.style.left = "50%";
+            toast.style.transform = "translateX(-50%)";
+            toast.style.background = "var(--ink)";
+            toast.style.color = "#fff";
+            toast.style.padding = "12px 24px";
+            toast.style.borderRadius = "12px";
+            toast.style.zIndex = "9999";
+            toast.style.fontSize = "14px";
+            toast.style.fontWeight = "600";
+            toast.style.boxShadow = "var(--shadow-md)";
+            toast.style.transition = "opacity 0.5s ease";
+            document.body.appendChild(toast);
+
+            setTimeout(() => { toast.style.opacity = "0"; }, 2500);
+            setTimeout(() => { document.body.removeChild(toast); }, 3000);
+        }
+
+        function selectModel(modelId) { 
+            document.getElementById('carModel').value = modelId; 
+            document.getElementById('calculator').scrollIntoView(); 
+            updateModelData(); 
+        }
+
+        // Gunakan Passive Event Listener untuk mempercepat skrol tanpa lag
+        window.addEventListener('scroll', () => { 
+            const header = document.getElementById('header'); 
+            if (window.scrollY > 10) header.classList.add('scrolled'); 
+            else header.classList.remove('scrolled'); 
+        }, { passive: true });
+
+        // Jalankan updatePoster & scalePoster sejurus selepas halaman dimuatkan
+        window.addEventListener("load", () => {
+            updatePoster();
+            scalePoster();
+        });
+    </script>
+</body>
+</html>
